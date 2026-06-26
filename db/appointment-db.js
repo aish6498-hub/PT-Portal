@@ -1,3 +1,5 @@
+// Feedback: Good separation of concerns here. Each collection has its own dedicated db file, 
+// keeping MongoDB logic out of the routes entirely. The Repository pattern makes the codebase easy to maintain and extend."
 import { connect } from './config.js';
 import mongodb from 'mongodb';
 import usersCollection from './users-db.js';
