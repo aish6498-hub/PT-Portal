@@ -123,6 +123,8 @@ section.booked-schedule div.single-booked-appointment {
    MOBILE ADJUSTMENTS
    ============================================================================= */
 
+/** Feedback: The PT-side booked schedule cards is not mobile responsive and could be updated. 
+Also, for the .booked-title class, I personally think the text-shadow: 1px 2px 0px would look better*/
 @media (max-width: 576px) {
   .submit-btn {
     width: 100%;
