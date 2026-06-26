@@ -1,3 +1,6 @@
+// Feedback: Good thinking behind the mock. Centralizing persona definitions in MOCK_PERSONAS 
+// makes the intent clear and keeps the rest of the codebase decoupled from specific user names. 
+// Easy to swap in real auth later without touching routes or frontend.
 import { connect } from './config.js';
 
 // Mocked auth: each role maps to exactly one strict persona.
